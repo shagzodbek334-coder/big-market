@@ -1,0 +1,113 @@
+.swiper {
+    width: 100%;
+    height: 80vh;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: white;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.infohero h3 {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+    width: 205px;
+    height: 16px;
+    top: 158px;
+    left: 163px;
+    opacity: 1;
+
+
+}
+
+.infohero h1 {
+    font-weight: 900;
+    font-size: 70px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    width: 600px;
+    height: 140px;
+    opacity: 1;
+
+    text-align: start;
+
+}
+
+.infohero h1 span {
+    color: rgba(70, 163, 88, 1);
+
+
+}
+
+.infohero p {
+    color: rgba(114, 114, 114, 1);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    width: 557px;
+    height: 45px;
+    top: 326px;
+    left: 163px;
+    opacity: 1;
+    text-align: start;
+
+
+}
+
+.infohero {
+    width: 700px;
+}
+
+.infohero button {
+    width: 140px;
+    height: 40px;
+    top: 415px;
+    left: 161px;
+    opacity: 1;
+    border-radius: 6px;
+    border: none;
+    margin-top: 20px;
+    margin-right: 570px;
+    background: rgba(70, 163, 88, 1);
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+
+
+}
+
+.infohero button:hover {
+    background: #4f46e5;
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+
+}

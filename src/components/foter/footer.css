@@ -1,0 +1,35 @@
+.footer {
+    font-family: 'Arial', sans-serif;
+    border-top: 1px solid var(--border-color);
+    background: rgba(70, 163, 88, 0.1);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.footer-top {
+
+    margin-top: 50px;
+    background-color: var(--bg-light);
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.footer-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-main);
+    font-size: 14px;
+}

@@ -1,0 +1,78 @@
+.dd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+
+}
+
+.dd .imgs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dd .imgs #big {
+    width: 404px;
+    height: 404px;
+    opacity: 1;
+    mix-blend-mode: Multiply;
+
+}
+
+.dd .infoo h1 {
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 16px;
+    letter-spacing: 0%;
+
+}
+
+.dd .infoo .fl {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.dd .infoo .fl span {
+    color: rgba(70, 163, 88, 1);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 16px;
+    letter-spacing: 0%;
+
+}
+
+.dd .infoo p {
+    color: rgba(114, 114, 114, 1);
+    margin-bottom: 20px;
+
+}
+
+.dd .infoo .plus-minus {
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+    align-items: center;
+}
+
+.dd .infoo .plus-minus button {
+    width: 33px;
+    height: 38px;
+    border: none;
+    background: linear-gradient(180deg, #46A358 0%, rgba(70, 163, 88, 0.8) 100%);
+    color: white;
+    cursor: pointer;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 16px;
+    letter-spacing: 0%;
+
+    top: 448px;
+    left: 746px;
+    opacity: 1;
+    border-radius: 29px;
+
+}
