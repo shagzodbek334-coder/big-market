@@ -41,7 +41,7 @@ export default function App() {
                                 </button>
                             </div>
                             <div className='imgsss'>
-                                <img src="./public/imgs/hero2.png" alt="" />
+                                <img src="http://localhost:5173/public/imgs/hero2.png" alt="" />
 
                             </div>
                         </div>
@@ -61,7 +61,7 @@ export default function App() {
                                 </button>
                             </div>
                             <div className='imgsss'>
-                                <img src="./public/imgs/hero2.png" alt="" />
+                                <img src="http://localhost:5173/public/imgs/hero2.png" alt="" />
 
                             </div>
                         </div>
@@ -80,7 +80,7 @@ export default function App() {
                                 </button>
                             </div>
                             <div className='imgsss'>
-                                <img src="./public/imgs/hero2.png" alt="" />
+                                <img src="http://localhost:5173/public/imgs/hero2.png" alt="" />
 
                             </div>
                         </div>

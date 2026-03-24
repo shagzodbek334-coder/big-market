@@ -1,10 +1,12 @@
 import React from 'react'
+import "./components.css"
+import { Link } from 'react-router-dom'
 
-function Chekout() {
+function Chekout({cart,setCheckout}) {
     return (
         <>
             <div className="receipt-container">
-               
+
                 <div className="receipt-header">
                     <div className="thank-you-box">
                         <div className="icon-envelope">📩</div>
@@ -13,7 +15,7 @@ function Chekout() {
                     <p className="status-text">Your order has been received</p>
                 </div>
 
-               
+
                 <div className="info-bar">
                     <div className="info-item">
                         <span>Order Number</span>
@@ -33,7 +35,7 @@ function Chekout() {
                     </div>
                 </div>
 
-              
+
                 <div className="order-details">
                     <h3 className="section-title">Order Details</h3>
                     <div className="table-header">
@@ -44,23 +46,7 @@ function Chekout() {
                         </div>
                     </div>
 
-                    <div className="product-list">
-                        {products.map(item => (
-                            <div key={item.id} className="product-item">
-                                <div className="product-info">
-                                    <div className="product-img">🌱</div>
-                                    <div>
-                                        <p className="product-name">{item.name}</p>
-                                        <p className="product-sku">SKU: {item.sku}</p>
-                                    </div>
-                                </div>
-                                <div className="product-price-info">
-                                    <span className="qty">(x {item.qty})</span>
-                                    <span className="subtotal">${item.subtotal.toFixed(2)}</span>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+
 
                     <div className="totals">
                         <div className="total-row">
@@ -74,12 +60,15 @@ function Chekout() {
                     </div>
                 </div>
 
-                
+
                 <div className="receipt-footer">
                     <p className="footer-note">
                         Your order is currently being processed. You will receive an order confirmation email shortly with the expected delivery date for your items.
                     </p>
-                    <button className="track-btn">Track your order</button>
+                    <button className="track-btn" onClick={()=>{
+                        setCheckout(false)
+
+                    }} ><Link to={"/"}>Track your order</Link></button>
                 </div>
             </div>
         </>

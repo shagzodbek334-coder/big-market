@@ -1,24 +1,33 @@
-import React from 'react'
-import Heroslider from '../../components/heroslider/Heroslider'
-import Signup from '../../components/Signup'
-import Box from '../../components/Box'
-import "../../index.css"
-import { Link } from 'react-router-dom'
+import React from 'react';
+import Heroslider from '../../components/heroslider/Heroslider';
+import Box from '../../components/Box';
+import "../../index.css";
+import { Link } from 'react-router-dom';
 
-
-function Home({ setSignup, signup }) {
+function Home({ data }) {
   return (
     <>
-
       <Heroslider />
-      {signup && <Signup signup={signup} setSignup={setSignup} />}
 
-      <div className='ff'>
-         <Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link><Link to={"/p"}><Box /></Link>
-
+      <div className="container">
+        <div className="ff">
+          {data && data.map((info) => (
+            <Link to={`/p/${info.id}`} key={info.id}>
+              <Box item={info} />
+            </Link>
+          ))} {data && data.map((info) => (
+            <Link to={`/p/${info.id}`} key={info.id}>
+              <Box item={info} />
+            </Link>
+          ))} {data && data.map((info) => (
+            <Link to={`/p/${info.id}`} key={info.id}>
+              <Box item={info} />
+            </Link>
+          ))}
+        </div>
       </div>
     </>
-  )
+  );
 }
 
-export default Home
+export default Home;

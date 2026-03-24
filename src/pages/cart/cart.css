@@ -56,3 +56,20 @@
     border-radius: 3px;
 
 }
+
+.carts {
+    overflow-y: auto;
+    height: 500px;
+    padding: 20px;
+
+}
+
+#po {
+    width: 70px;
+    height: 70px;
+    top: 219px;
+    left: 122px;
+    opacity: 1;
+    mix-blend-mode: Multiply;
+
+}
